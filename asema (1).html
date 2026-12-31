@@ -1,0 +1,140 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Асемага чакыруу</title>
+<meta name="claude:search" content="Асемага арналган романтикалуу жолугушуу чакыруусу, кыргызча жана орусча. Суроолор кезек менен чыгат: макулдук, убакыт, жер. Жообу WhatsApp аркылуу жөнөтүлөт.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@400;600;800&display=swap">
+<style>
+:root{--bg1:#ffd9e4;--bg2:#f7a8c0;--card:#fffafb;--ink:#5a1a38;--rose:#d62f64;--line:#f6bfd0;color-scheme:light}
+body{margin:0;background:linear-gradient(160deg,var(--bg1),var(--bg2)) fixed var(--bg1);color:var(--ink);font:17px Nunito,system-ui,sans-serif;min-height:100vh}
+main{position:relative;z-index:1;max-width:420px;margin:0 auto;padding-block:16px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button,input,textarea{font:inherit;color:inherit}
+.lang{display:flex;justify-content:flex-end;gap:6px;margin-bottom:14px}
+.lang button{border:2px solid var(--rose);background:none;border-radius:99px;padding:4px 14px;font-weight:800;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--rose);color:#fff}
+.card{background:var(--card);border-radius:32px;padding:28px 20px;box-shadow:0 18px 40px #8a1f4a40;text-align:center}
+.big{font-size:4.5rem;line-height:1;display:inline-block;animation:beat 1.4s infinite}
+@keyframes beat{15%{transform:scale(1.15)}30%{transform:scale(1)}}
+h1{font-family:Lobster,cursive;font-weight:400;font-size:2.1rem;line-height:1.25;margin:16px 0}
+.row{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;min-height:64px}
+.btn{border:2px solid var(--rose);border-radius:99px;background:var(--rose);color:#fff;font-weight:800;padding:14px 30px;cursor:pointer}
+.alt{background:none;color:var(--rose)}
+.btn:disabled{opacity:.45}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.opts button{border:2px solid var(--line);background:#fff;border-radius:16px;padding:14px 6px;font-weight:600;cursor:pointer}
+.opts button[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#fff}
+input,textarea{box-sizing:border-box;width:100%;border:2px solid var(--line);border-radius:16px;padding:12px;background:#fff;margin:6px 0 16px}
+label{display:block;text-align:left;font-weight:600}
+.card dt{font-size:.85rem;opacity:.7}.card dd{margin:0 0 10px;font-weight:800;overflow-wrap:anywhere;white-space:pre-wrap}
+.wrap{position:relative}#scratch{position:absolute;inset:0;width:100%;height:100%;border-radius:32px;touch-action:none;cursor:grab;transition:opacity .5s}
+.cats{display:block;width:100%;max-width:300px;height:auto;margin:0 auto -4px;overflow:visible}
+.c1,.c2{animation:play 1.6s ease-in-out infinite}.c2{animation-delay:-.8s}
+@keyframes play{50%{transform:translateY(-7px)}}
+.tail{animation:wag 1.2s ease-in-out infinite alternate;transform-origin:-22px 92px}
+@keyframes wag{to{transform:rotate(16deg)}}
+.yarn{animation:roll 2.4s ease-in-out infinite alternate}
+@keyframes roll{from{transform:translateX(-18px)}to{transform:translateX(18px)}}
+.love{transform-origin:150px 25px;animation:beat 1.4s infinite}
+button,.btn{min-height:48px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.lang button{min-height:40px}
+input,textarea{font-size:16px}
+@media(max-width:400px){.card{padding:22px 14px;border-radius:26px}#scratch{border-radius:26px}h1{font-size:1.75rem;margin:12px 0}.big{font-size:3.4rem}}
+.opts.one{grid-template-columns:1fr}
+.back{background:none;border:0;text-decoration:underline;margin-top:14px;cursor:pointer}
+a.btn{display:block;text-decoration:none;margin-bottom:12px}
+.fall{position:fixed;top:-40px;pointer-events:none;animation:fall linear infinite;opacity:.7}
+@keyframes fall{to{transform:translateY(110vh) rotate(200deg)}}
+@media(prefers-reduced-motion:reduce){.fall,.big,.cats *{animation:none}.fall{display:none}}
+</style>
+<div id="hearts" aria-hidden="true"></div>
+<main>
+<div class="lang"><button type="button" data-l="ky">КЫР</button><button type="button" data-l="ru">РУС</button></div>
+<svg class="cats" viewBox="0 0 300 116" role="img" aria-label="Два котёнка играют с клубком"><g transform="translate(90 0)"><g class="c1">
+<path class="tail" d="M-22 92C-55 92-50 52-36 50" fill="none" stroke="#f4a261" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="0" cy="80" rx="28" ry="26" fill="#f4a261"/>
+<path d="M-26 36L-22 6L-4 22ZM26 36L22 6L4 22Z" fill="#f4a261"/><circle cx="0" cy="40" r="27" fill="#f4a261"/>
+<path d="M-15 38q5-7 10 0M5 38q5-7 10 0M-6 50q3 4 6 0q3 4 6 0" fill="none" stroke="#5a2a10" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="-17" cy="47" r="4" fill="#ff7fa8" opacity=".7"/><circle cx="17" cy="47" r="4" fill="#ff7fa8" opacity=".7"/>
+<ellipse cx="-11" cy="104" rx="10" ry="6" fill="#f4a261"/><ellipse cx="11" cy="104" rx="10" ry="6" fill="#f4a261"/></g></g><g transform="translate(210 0) scale(-1 1)"><g class="c2">
+<path class="tail" d="M-22 92C-55 92-50 52-36 50" fill="none" stroke="#8d6b86" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="0" cy="80" rx="28" ry="26" fill="#8d6b86"/>
+<path d="M-26 36L-22 6L-4 22ZM26 36L22 6L4 22Z" fill="#8d6b86"/><circle cx="0" cy="40" r="27" fill="#8d6b86"/>
+<path d="M-15 38q5-7 10 0M5 38q5-7 10 0M-6 50q3 4 6 0q3 4 6 0" fill="none" stroke="#2e1228" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="-17" cy="47" r="4" fill="#ff7fa8" opacity=".7"/><circle cx="17" cy="47" r="4" fill="#ff7fa8" opacity=".7"/>
+<ellipse cx="-11" cy="104" rx="10" ry="6" fill="#8d6b86"/><ellipse cx="11" cy="104" rx="10" ry="6" fill="#8d6b86"/></g></g><g class="yarn"><circle cx="150" cy="96" r="14" fill="#d62f64"/><path d="M139 90q12 2 20 16M145 83q14 6 17 18M137 99q8 0 14 11" fill="none" stroke="#ffc2d4" stroke-width="2"/></g><path class="love" d="M150 38c-18-11-14-26-5-26 3 0 5 3 5 5 0-2 2-5 5-5 9 0 13 15-5 26Z" fill="#d62f64"/></svg>
+<div class="wrap"><div class="card" id="card" aria-live="polite"></div><canvas id="scratch" tabindex="0" role="button" aria-label="Сотри меня"></canvas></div>
+</main>
+<script>
+const T={
+ky:{q1:'Асема, бүгүн жолугалыбы?',yes:'Ооба ❤',no:'Жок',thanks:'Демек, макулсуң! Буга аябай кубанып турам',q2:'Саат канчада жолугабыз?',own:'Же өзүң каалаган убакытты кой',q3:'Кайда баргың келет?',places:['☕ Кафе','🕯️ Ресторан','🎬 Кино','✨ Сейилдөө'],ownPlace:'Же өзүң каалаган жерди жаз',q4:'Мага бир нерсе жазып кой',opt:'Кааласаң эле 🙂',next:'Улантуу',back:'Артка',send:'Жоопту жөнөтүү 💌',hint:'WhatsApp ачылганда «жөнөтүү» белгисин басып кой',sum:'Баары туурабы?',qg:'Эмне ойнойбуз?',games:['🎮 PlayStation','💬 Сүйлөшөбүз','🤝 Жолукканда чечебиз'],gameLabel:'Эмне кылабыз',labels:['Убакыт','Жер','Сөзүң'],today:'бүгүн',bye:'Сени чыдамсыздык менен күтөм ❤',m:['Макул, жолугалы ❤','Бүгүн саат ','Бара турган жер: ']},
+ru:{q1:'Асема, увидимся сегодня?',yes:'Да ❤',no:'Нет',thanks:'Так ты согласилась, я так рад за это',q2:'Во сколько встретимся?',own:'Или выбери своё время',q3:'Куда хочешь пойти?',places:['☕ Кафе','🕯️ Ресторан','🎬 Кино','✨ Прогулка'],ownPlace:'Или напиши своё место',q4:'Напиши мне что-нибудь',opt:'Если хочешь 🙂',next:'Дальше',back:'Назад',send:'Отправить ответ 💌',hint:'Когда откроется WhatsApp, нажми «отправить»',sum:'Всё верно?',qg:'Во что поиграем?',games:['🎮 PlayStation','💬 Просто поболтаем','🤝 Решим при встрече'],gameLabel:'Чем займёмся',labels:['Время','Место','Твои слова'],today:'сегодня',bye:'Жду тебя с нетерпением ❤',m:['Да, давай увидимся ❤','Сегодня в ','Куда пойдём: ']}};
+let lang='ru',game=-1,step=1,nos=0,time='',place=-1,custom='',note='';
+const card=document.getElementById('card');
+const esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const placeName=()=>custom.trim()||(place>=0?T[lang].places[place].replace(/^\S+ /,''):'');
+function render(){
+  const t=T[lang];
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+  const chip=(k,v,l,on)=>`<button type="button" data-${k}="${v}" aria-pressed="${on}">${l}</button>`;
+  const back=`<button type="button" class="back" data-go="${{2:1,3:2,3.5:3,4:3.5,5:4}[step]}">${t.back}</button>`;
+  if(step===1){
+    const s=1-nos*.2;
+    card.innerHTML=`<span class="big">💝</span><h1>${t.q1}</h1><div class="row"><button type="button" class="btn" data-go="1.5" style="font-size:${1+nos*.12}rem">${t.yes}</button>${nos<5?`<button type="button" class="btn alt" id="no" style="transform:scale(${s})">${t.no}</button>`:''}</div>`;
+  }else if(step===1.5){
+    card.innerHTML=`<span class="big">🥰</span><h1>${t.thanks}</h1><button type="button" class="btn" data-go="2">${t.next}</button>`;
+  }else if(step===2){
+    card.innerHTML=`<h1>${t.q2}</h1><div class="opts">${['16:00','22:00'].map(v=>chip('time',v,v,time===v)).join('')}</div><label>${t.own}<input type="time" id="time" value="${time}"></label><button type="button" class="btn" id="next" data-go="3" ${time?'':'disabled'}>${t.next}</button><br>${back}`;
+  }else if(step===3){
+    card.innerHTML=`<span class="big">🌹</span><h1>${t.q3}</h1><div class="opts">${t.places.map((p,i)=>chip('place',i,p,place===i)).join('')}</div><input id="own" aria-label="${t.ownPlace}" placeholder="${t.ownPlace}" value="${esc(custom)}"><button type="button" class="btn" id="next" data-go="3.5" ${placeName()?'':'disabled'}>${t.next}</button><br>${back}`;
+  }else if(step===3.5){
+    card.innerHTML=`<span class="big">🎲</span><h1>${t.qg}</h1><div class="opts one">${t.games.map((g,i)=>chip('game',i,g,game===i)).join('')}</div><button type="button" class="btn" data-go="4" ${game<0?'disabled':''}>${t.next}</button><br>${back}`;
+  }else if(step===4){
+    card.innerHTML=`<span class="big">💌</span><h1>${t.q4}</h1><textarea id="note" rows="3" aria-label="${t.q4}" placeholder="${t.opt}">${esc(note)}</textarea><button type="button" class="btn" data-go="5">${t.next}</button><br>${back}`;
+  }else{
+    const rows=[[t.labels[0],t.today+' '+time],[t.labels[1],placeName()],[t.gameLabel,T[lang].games[game]]];
+    if(note.trim())rows.push([t.labels[2],note.trim()]);
+    card.innerHTML=`<span class="big">💞</span><h1>${t.sum}</h1><dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p><b>${t.bye}</b></p><a class="btn" id="send" target="_blank" rel="noopener">${t.send}</a><p>${t.hint}</p>${back}`;
+    link();
+  }
+}
+const msg=()=>{const m=T[lang].m;return m[0]+'\n'+m[1]+time+'\n'+m[2]+placeName()+'\n'+T[lang].gameLabel+': '+T[lang].games[game]+(note.trim()?'\n'+note.trim():'')+'\n— Асема'};
+const link=()=>{const a=document.getElementById('send');a.href='https://api.whatsapp.com/send?phone=996552055729&text='+encodeURIComponent(msg());if(window.self===window.top)a.removeAttribute('target')};
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const d=b.dataset;
+  if(d.l)lang=d.l;
+  else if(d.go)step=+d.go;
+  else if(b.id==='no')nos++;
+  else if(d.time)time=d.time;
+  else if(d.game)game=+d.game;
+  else if(d.place){place=+d.place;custom=''}
+  render();
+});
+document.addEventListener('input',e=>{
+  const i=e.target;
+  if(i.id==='time'){time=i.value;document.querySelectorAll('[data-time]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.time===time));document.getElementById('next').disabled=!time}
+  if(i.id==='own'){custom=i.value;if(custom)place=-1;document.querySelectorAll('[data-place]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.place===place));document.getElementById('next').disabled=!placeName()}
+  if(i.id==='note'){note=i.value}
+});
+for(let i=0;i<14;i++){const h=document.createElement('span');h.className='fall';h.textContent=['❤','🌸','💕'][i%3];h.style.cssText=`left:${i*7+2}%;color:#d62f64;animation-duration:${7+i%5*2}s;animation-delay:-${i*1.3}s`;document.getElementById('hearts').append(h)}
+render();
+const cv=document.getElementById('scratch'),cx=cv.getContext('2d');
+card.inert=true;
+cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;
+const W=cv.width,H=cv.height,g=cx.createLinearGradient(0,0,W,H);
+g.addColorStop(0,'#ff8fb8');g.addColorStop(1,'#e84a84');
+cx.fillStyle=g;cx.fillRect(0,0,W,H);
+cx.fillStyle='#fff';cx.textAlign='center';cx.font='800 30px Nunito,system-ui,sans-serif';
+cx.fillText('Сотри меня 💗',W/2,H/2);
+cx.globalCompositeOperation='destination-out';cx.lineWidth=56;cx.lineCap='round';cx.strokeStyle='#000';
+let last=null;
+const pos=e=>{const b=cv.getBoundingClientRect();return[(e.clientX-b.left)*W/b.width,(e.clientY-b.top)*H/b.height]};
+const rub=e=>{const p=pos(e);cx.beginPath();cx.moveTo(...last);cx.lineTo(p[0]+.1,p[1]);cx.stroke();last=p};
+const reveal=()=>{card.inert=false;cv.style.opacity=0;cv.style.pointerEvents='none';setTimeout(()=>cv.remove(),500)};
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);last=pos(e);rub(e)};
+cv.onpointermove=e=>{if(last)rub(e)};
+cv.onpointerup=cv.onpointercancel=()=>{last=null;const d=cx.getImageData(0,0,W,H).data;let c=0,n=0;for(let i=3;i<d.length;i+=64){n++;if(!d[i])c++}if(c/n>.4)reveal()};
+cv.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();reveal()}};
+</script>
